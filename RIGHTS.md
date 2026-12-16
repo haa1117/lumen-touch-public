@@ -1,6 +1,6 @@
 # Rights and Usage
 
-This repository is a portfolio case study of work on "Lumen Touch: Unlock Effects".
+This repository is a portfolio case study of "Lumen Touch: Unlock Effects", which we created.
 
 - Production source code is private and is not part of this repository. No licence to it is granted.
 - The text, diagrams and screenshots here are provided for demonstration and evaluation. You may read and link to them.

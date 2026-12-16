@@ -2,7 +2,7 @@
 
 ## Context
 
-Lumen Touch adds a small moment of animation each time the phone is opened.
+We created Lumen Touch, an Android app that plays a small animation from the fingerprint sensor, the face camera or a spot you choose each time you unlock your phone.
 
 ## Goal
 
